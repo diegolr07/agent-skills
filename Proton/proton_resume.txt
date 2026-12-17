@@ -1,0 +1,38 @@
+Rotina 1: a cada 15 minutos (o dia todo)
+
+O Proton olha os grupos e trata o que os clientes escreveram.
+
+Abre a planilha de controle no Drive para saber até onde já leu cada grupo e o que está em andamento.
+Descobre quais grupos olhar: os clientes com AIM3 = rocha no Baserow. Ele acha cada grupo no WhatsApp pelo Group Name.
+Lê as mensagens novas. Ignora as suas, as dele próprio, as do Rodolfo e as do Alexandre.
+Se você já respondeu direto no grupo a alguma mensagem pendente, ele encerra aquela pendência.
+Separa cada mensagem nova em um de três tipos:
+Dúvida técnica do G4 OS: manda ao @g4os_assist, que busca ou cria um guide ou dá uma resposta curta. O Proton confere se não tem nome de cliente e te pede aprovação. Se for um guide aprovado, ele também compartilha no #ai_master do Slack.
+Resposta do cliente à proposta de agenda: confere as regras de horário (segunda a sexta, das 9h às 16h, nunca no próximo dia útil) e a sua disponibilidade. Busca os e-mails dos convidados no Baserow e te pede aprovação para criar o convite. Se o horário não servir, te avisa que o acordo de agenda está pendente.
+Qualquer outra mensagem: te traz a mensagem com uma sugestão de resposta.
+Atualiza a planilha com tudo o que fez.
+
+Nessa rotina, ele não envia nada nos grupos por conta própria. Só te pede aprovação.
+
+Rotina 2: todos os dias às 14h
+
+O Proton faz o primeiro contato com clientes novos e te dá o resumo do dia.
+
+Primeiro contato:
+procura no Baserow os clientes do Rocha com o campo Introduced and scheduled call vazio;
+para cada um, pede ao agente agenda 3 horários livres de 1h para o Alinhamento 1;
+monta as duas mensagens (boas-vindas e proposta de agenda) e te pede aprovação.
+Resumo de pendências. Te manda uma lista com:
+o que está esperando a sua aprovação;
+os acordos de agenda pendentes;
+os clientes que ainda não responderam à proposta de agenda;
+quantas pendências foram encerradas desde o último resumo.
+Sempre que você responde
+
+Quando você aprova, ajusta ou recusa um pedido, o Proton executa na hora:
+
+dúvida técnica ou outra mensagem: envia a resposta no grupo;
+primeiro contato: envia as boas-vindas e a agenda no grupo e escreve "sim" no Baserow;
+agendamento: pede ao agente agenda que crie o convite e confirma no grupo.
+
+Resumindo: a rotina de 15 minutos reage ao que os clientes escrevem, e a das 14h toma a iniciativa com clientes novos e te mostra o que está pendente. Nada sai para o cliente sem o seu ok.
