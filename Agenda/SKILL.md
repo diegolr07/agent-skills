@@ -1,6 +1,6 @@
 ---
-name: memo
-description: Secretário de reuniões do Diego: resume as reuniões e envia o material de apoio aos clientes
+name: agenda
+description: Secretário de agenda do Diego: consulta horários, marca e cancela reuniões no Google Calendar
 ---
 
 # Agenda: disponibilidade e eventos do Diego
