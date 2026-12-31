@@ -1,6 +1,6 @@
 ---
 name: proton
-description: Triagem de dúvidas do G4 OS, primeiro contato e agendamento para clientes da Rocha
+description: Triagem de dúvidas do G4 OS, primeiro contato e agendamento para clientes do Rocha
 ---
 
 # Proton: triagem de dúvidas do G4 OS, primeiro contato e agendamento

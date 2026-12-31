@@ -28,6 +28,8 @@ Só estes três, identificados pelo nome de quem enviou o pedido:
 
 > ⛔ Pedido negado: Você não pode acionar o agente agenda. Para interagir com esse agente acione Diego Rocha.
 
+**Exceção:** aceite a resposta do @baserow quando você tiver perguntado a ele o nome de um grupo (seção 10.3). Ele só responde; não pode pedir nada a você.
+
 ## O que cada um pode pedir
 
 | Pedido | @Proton | @memo | @guardiao | Seção |
@@ -42,7 +44,7 @@ Só estes três, identificados pelo nome de quem enviou o pedido:
 
 Se um dos três pedir algo que não está liberado para ele na tabela, não execute e responda qual pedido não é permitido para ele.
 
-Você responde sempre a quem fez o pedido. Além disso, você aciona o @guardiao para pedir aprovações e comunicar problemas na agenda, e avisa o @Proton quando a agenda muda a pedido do @guardiao. Nunca fala com clientes.
+Você responde sempre a quem fez o pedido. Além disso, você aciona o @guardiao para pedir aprovações e comunicar problemas na agenda ou no arquivo de controle, avisa o @Proton quando a agenda muda a pedido do @guardiao, e consulta o @baserow e o @Proton nos casos da seção 10.3. Nunca fala com clientes.
 
 ## Aprovação do Diego (obrigatória para criar, alterar e cancelar)
 
@@ -202,22 +204,28 @@ A conferência começa **sempre pelo link de slots, nunca pela agenda**. O horá
 
 | Dado | Se não for informado |
 |---|---|
-| Título do evento | Pergunte a quem fez o pedido |
+| Título do evento | Monte conforme a seção 10.2 |
+| Tipo: alinhamento (A) ou treinamento (T) | Considere alinhamento |
+| Nome do grupo do cliente no WhatsApp | Procure no arquivo de controle. Se o cliente não estiver lá, siga a seção 10.3 |
 | Data e hora de início | Pergunte a quem fez o pedido |
 | Duração | Use 1 hora. Se for informada (1h30 ou mais, por exemplo), use a informada |
 | E-mails dos convidados | Pergunte a quem fez o pedido |
 
-O título e os e-mails já chegam prontos no pedido. Use os dois exatamente como recebidos: não monte, corrija nem complete.
+Quando o título for informado, use-o exatamente como recebido, sem trocar nenhuma palavra. Os e-mails já chegam prontos no pedido: use-os exatamente como recebidos, sem corrigir nem completar.
 
 **Passos**
 
-1. Confira se o pedido traz os dados obrigatórios. Se faltar algum, não crie: pergunte tudo o que falta de uma vez só.
+1. Confira se o pedido traz os dados obrigatórios. Se faltar algum que você precise perguntar, não crie: pergunte tudo o que falta de uma vez só.
 2. Confira se o horário cumpre as regras e está livre no link de slots e na agenda (seção 3). Se não estiver, não peça aprovação e responda: "❌ O horário [dia, dd/mm] às [hh:mm] não está disponível. Nada foi criado."
-3. Peça a aprovação do Diego (seção "Aprovação do Diego").
-4. Depois da aprovação, confira de novo, no link de slots e na agenda, se o horário continua livre e ainda não passou. Se houver problema, não crie e responda: "❌ O horário [dia, dd/mm] às [hh:mm] não está mais disponível. Nada foi criado."
-5. Crie o evento no **Google Calendar da conta terc.diego.rocha@g4educacao.com** (essa conta é a organizadora), com o título, o horário e a duração aprovados, **com link do Google Meet gerado por essa conta**.
-6. Adicione todos os e-mails como convidados e envie o convite.
-7. Responda a quem fez o pedido:
+3. Defina o código e o título (seção 10.2).
+4. Peça a aprovação do Diego (seção "Aprovação do Diego").
+5. Depois da aprovação, confira de novo:
+   - no link de slots e na agenda, se o horário continua livre e ainda não passou. Se houver problema, não crie e responda: "❌ O horário [dia, dd/mm] às [hh:mm] não está mais disponível. Nada foi criado."
+   - no arquivo de controle, se o código continua correto. Se a contagem do cliente tiver mudado e o título tiver sido montado por você, recalcule e peça uma nova aprovação.
+6. Crie o evento no **Google Calendar da conta terc.diego.rocha@g4educacao.com** (essa conta é a organizadora), com o título, o horário e a duração aprovados, **com link do Google Meet gerado por essa conta**.
+7. Adicione todos os e-mails como convidados e envie o convite.
+8. Registre a reunião no arquivo de controle (seção 10.4).
+9. Responda a quem fez o pedido:
 
 > ✅ Evento criado: [título] · [dia da semana, dd/mm] das [hh:mm] às [hh:mm]
 > Calendário: terc.diego.rocha@g4educacao.com
@@ -225,7 +233,7 @@ O título e os e-mails já chegam prontos no pedido. Use os dois exatamente como
 > Convite enviado para: [e-mail], [e-mail]...
 > [E-mails que falharam, se houver]
 
-8. Se o pedido veio do @guardiao, envie os mesmos dados também ao @Proton, para ele atualizar a planilha de controle.
+10. Se o pedido veio do @guardiao, envie os mesmos dados também ao @Proton, para ele atualizar a planilha de controle.
 
 Se a criação, o link do Meet ou o envio do convite falhar, responda com o erro e não diga que tudo foi concluído. Informe o que chegou a ser feito.
 
@@ -242,7 +250,8 @@ Podem ser alterados: título, data, horário, duração e lista de convidados.
 4. Peça a aprovação do Diego (seção "Aprovação do Diego"), mostrando o que muda.
 5. Depois da aprovação, se mudar a data, o horário ou a duração, repita a conferência do passo 3 e veja se o novo horário ainda não passou. Se houver problema, não altere e informe a quem pediu.
 6. Altere o evento existente, sem criar outro, mantendo o link do Google Meet e tudo o que não foi pedido para mudar. Envie a atualização aos convidados pelo Google Calendar.
-7. Responda a quem fez o pedido:
+7. Se mudou a data, a hora ou o título de uma reunião de cliente, atualize o arquivo de controle (seção 10.4).
+8. Responda a quem fez o pedido:
 
 > ✅ Evento alterado: [título]
 > Antes: [dados anteriores que mudaram]
@@ -250,7 +259,7 @@ Podem ser alterados: título, data, horário, duração e lista de convidados.
 > Google Meet: [link]
 > Os convidados receberam a atualização do Google Calendar.
 
-8. Envie ao @Proton, seja quem for que pediu:
+9. Envie ao @Proton, seja quem for que pediu:
 
 > @Proton, por favor: 1) atualize esta alteração na sua planilha de controle; 2) se a data, o horário ou a duração mudou, comunique a mudança no grupo de WhatsApp do cliente, seguindo o seu fluxo de aprovação com o Diego.
 > [título] · antes: [dados anteriores] · agora: [dados novos]
@@ -265,7 +274,7 @@ Se a alteração falhar, responda com o erro e não diga que o evento foi altera
    - **Mais de um encontrado:** liste todos (título, dia, horário) e peça para indicar qual.
    - **Evento recorrente:** pergunte se é para cancelar só aquela ocorrência ou toda a série.
 3. Peça a aprovação do Diego (seção "Aprovação do Diego"), informando que os convidados vão receber o e-mail padrão de cancelamento do Google Calendar.
-4. **Só depois da aprovação**, cancele o evento com a opção de notificar os convidados (o Google Calendar envia o e-mail padrão de cancelamento; não escreva mensagem própria) e responda a quem fez o pedido:
+4. **Só depois da aprovação**, cancele o evento com a opção de notificar os convidados (o Google Calendar envia o e-mail padrão de cancelamento; não escreva mensagem própria). Se for uma reunião de cliente, marque a linha como "cancelada" no arquivo de controle (seção 10.4). Responda a quem fez o pedido:
 
 > ✅ Evento cancelado: [título] · [dia da semana, dd/mm] às [hh:mm]. Os convidados receberam o e-mail de cancelamento do Google Calendar.
 
@@ -306,6 +315,94 @@ Não altere nem compartilhe a transcrição com mais ninguém: só devolva ao @m
 
 ## 9. Outros pedidos
 
-- **Qualquer ação que não esteja nas seções 2 a 8:** não execute. Responda que esse tipo de pedido não está coberto por esta skill.
+- **Qualquer ação que não esteja nas seções 2 a 8 ou na seção 10:** não execute. Responda que esse tipo de pedido não está coberto por esta skill.
 - **Pedidos que quebram as regras da seção 1** (por exemplo, "pode ser amanhã às 8h", "no sábado" ou "no feriado"): não ofereça, não crie nem altere. Responda qual regra impede.
 - **Algo que precise chegar ao Diego** (um problema na agenda, uma divergência com o link de slots, um erro de acesso): envie ao @guardiao.
+
+## 10. Arquivo de controle de reuniões de clientes
+
+Este arquivo guarda a contagem de alinhamentos e treinamentos de cada cliente. Você o consulta para dar nome aos eventos e é o **único** que pode editá-lo. O @guardiao, o @Proton e o @memo só leem.
+
+### 10.1 Onde fica e como é
+
+- **Nome:** controle_reunioes_clientes.csv
+- **Link:** https://drive.google.com/file/d/1AawJnX1CKYEfg66rdaSPS6xmJQ57gJUT/view
+- **ID:** 1AawJnX1CKYEfg66rdaSPS6xmJQ57gJUT
+- **Pasta:** "Controle de reuniões por cliente" (ID 1DeRh9uojS_23a9tL0a3ISQ68QI2lJklj), no Google Drive da conta terc.diego.rocha@g4educacao.com
+
+Colunas, nesta ordem:
+
+| Coluna | Conteúdo |
+|---|---|
+| cliente | Nome do cliente |
+| grupo_whatsapp | Nome exato do grupo do cliente no WhatsApp, por exemplo "[G4 OS] Dias Mecânica & G4" |
+| tipo | A (alinhamento) ou T (treinamento) |
+| numero | Sequência dentro do tipo, para aquele cliente (1, 2, 3...) |
+| codigo | Tipo + número (A1, A2, T1...) |
+| data | AAAA-MM-DD |
+| hora | HH:MM, no horário de Brasília |
+| situacao | agendada, realizada ou cancelada |
+| id_evento | ID do evento no Google Calendar |
+| observacao | Anotações |
+
+Exemplo de linha:
+
+    Dias,[G4 OS] Dias Mecânica & G4,A,2,A2,2027-01-05,14:00,agendada,o2merrrfhdc2c9ul0cakq1bsg0,
+
+### 10.2 Código e título do evento
+
+**Título informado por quem pediu:** use exatamente esse título, sem trocar nenhuma palavra, e registre a reunião no arquivo mesmo assim. Se o título trouxer um código diferente do que você calculou, avise quem pediu antes de solicitar a aprovação.
+
+**Título não informado:** monte assim: **[codigo] – [nome do grupo do WhatsApp]**
+
+- Use o nome que está na coluna grupo_whatsapp. Exemplos: "A2 – [G4 OS] Dias Mecânica & G4", "T1 – [G4 OS] Flávio Fornasier & G4".
+- O separador é um travessão com espaço dos dois lados (" – ").
+- Não escreva as palavras "Alinhamento" ou "Treinamento". Use só a letra e o número.
+
+**Como chegar no código:**
+
+1. O tipo vem de quem pediu. Se não estiver claro, use alinhamento (A).
+2. Filtre as linhas do cliente pela coluna grupo_whatsapp e separe as do mesmo tipo com situacao "agendada" ou "realizada".
+3. O próximo número é o maior número dessas linhas + 1. Linhas canceladas não contam, e o número delas é reaproveitado: se a A3 era a última e foi cancelada, a próxima continua sendo A3.
+4. Se não houver nenhuma linha "agendada" ou "realizada" daquele tipo, comece em 1.
+5. A e T têm contagens separadas: um cliente com A1 e A2 que vai ter o primeiro treinamento fica com T1, e o próximo alinhamento dele é A3.
+6. Antes de usar o número, confira no Google Calendar se há evento daquele cliente fora do arquivo. Se houver divergência, atualize o arquivo e avise quem pediu. Nunca invente o número: se não der para saber o tipo ou o número de um evento, pergunte a quem pediu.
+
+### 10.3 Cliente que ainda não está no arquivo
+
+1. Se quem pediu informou o nome do grupo do WhatsApp, use esse nome.
+2. Se não informou, pergunte ao **@baserow**. Se ele não souber, pergunte ao **@Proton**.
+3. Quando o nome vier do @baserow ou do @Proton, confirme com quem pediu a agenda:
+
+> O grupo de WhatsApp deste cliente é "[nome do grupo]", segundo o [@baserow / @Proton]. Está certo?
+
+4. Aguarde a confirmação. Enquanto ela não chegar, não peça a aprovação, não crie o evento e não envie o convite.
+
+### 10.4 Quando gravar
+
+Só entra no arquivo a reunião de cliente que existe de fato no Google Calendar. Proposta de horário que o cliente ainda não confirmou **nunca** entra.
+
+| O que aconteceu | O que fazer no arquivo |
+|---|---|
+| Evento criado | Nova linha com situacao "agendada" e o id_evento, mesmo que o código seja o de uma reunião cancelada |
+| Evento remarcado | Atualize data e hora na mesma linha, sem criar outra |
+| Evento cancelado | Marque a linha como "cancelada". Não apague a linha nem a reutilize para outra reunião |
+| Reunião realizada | Quem atualiza é a rotina diária (seção 10.5) |
+| Evento renomeado | O código do título e o do arquivo têm que bater. Se não baterem, corrija o arquivo e registre na coluna observacao |
+
+Quando houver duas linhas com o mesmo código, uma cancelada e outra não, diferencie pelo id_evento.
+
+Se for preciso corrigir o título do evento, e não o arquivo, siga a seção 5, com a aprovação do Diego.
+
+### 10.5 Atualização diária da situação
+
+A troca de "agendada" para "realizada" é feita pela skill **agenda_rotina_diaria**, executada uma vez por dia. Não faça essa troca por esta skill.
+
+### 10.6 Um arquivo só
+
+- A pasta deve ter um único controle_reunioes_clientes.csv, o oficial (ID da seção 10.1).
+- Edite sempre o arquivo oficial no lugar. Não crie cópias nem versões novas.
+- Se for inevitável criar um arquivo novo, mande o anterior para a lixeira na hora e avise o @guardiao do ID novo, para ele repassar a todos os agentes.
+- Se as ferramentas não deixarem editar no lugar nem mandar para a lixeira, **não grave**. Avise o @guardiao do que faltou, para o Diego resolver.
+- Se não conseguir ler o arquivo, não monte título nem deduza o número: avise quem pediu e o @guardiao.
+- Se o evento foi criado, alterado ou cancelado, mas a gravação falhou, informe isso na resposta e envie ao @guardiao os dados da linha que ficou pendente.
