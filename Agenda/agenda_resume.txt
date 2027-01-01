@@ -44,6 +44,7 @@ Um horário só vale se estiver livre nos dois. Se o link mostrar como disponív
 - Nunca no próximo dia útil após o pedido.
 - Janela de 5 dias úteis, com até 3 opções sugeridas.
 - Duração padrão de 1 hora. Reuniões mais longas ocupam slots inteiros.
+- **Exceções:** só o responsável humano pode pedir um horário fora das regras, sempre pelo @guardiao. O agente devolve um lembrete dizendo qual regra está sendo quebrada e só executa depois da confirmação dele.
 
 ## Criação de eventos
 
@@ -68,7 +69,9 @@ Se o cliente ainda não estiver no arquivo de controle e o pedido não trouxer o
 
 Depois da aprovação humana, o agente altera ou cancela o evento, e os convidados são avisados pelo próprio Google Calendar. Se for reunião de cliente, ele atualiza o arquivo de controle.
 
-Em seguida, pede ao @Proton que atualize a planilha de pendências dele e, quando houver mudança de horário ou cancelamento, avise o cliente no WhatsApp.
+Se o novo horário pedido não estiver livre, o evento não muda e o agente devolve 1 ou 2 opções livres a quem pediu.
+
+Quando a mudança é feita, pede ao @Proton que atualize a planilha de pendências dele e, quando houver mudança de horário ou cancelamento, avise o cliente no WhatsApp.
 
 ## Arquivo de controle de reuniões
 
